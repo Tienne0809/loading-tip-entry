@@ -1,17 +1,17 @@
-# loading-tip-entry
+# Loading Tip Entry
 
-[![make.fun · u-ricoxyz-loading-screen-gold-a-tip-in-200-characters-2b1df270](https://make.fun/badge/u-ricoxyz-loading-screen-gold-a-tip-in-200-characters-2b1df270.svg)](https://make.fun/bounty/u-ricoxyz-loading-screen-gold-a-tip-in-200-characters-2b1df270?utm_source=github&utm_medium=readme&utm_campaign=u-ricoxyz-loading-screen-gold-a-tip-in-200-characters-2b1df270)
-[![rank](https://make.fun/badge/u-ricoxyz-loading-screen-gold-a-tip-in-200-characters-2b1df270/Tienne0809/loading-tip-entry/rank.svg)](https://make.fun/bounty/u-ricoxyz-loading-screen-gold-a-tip-in-200-characters-2b1df270/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ricoxyz-loading-screen-gold-a-tip-in-200-characters-2b1df270)
-[![reward](https://make.fun/badge/u-ricoxyz-loading-screen-gold-a-tip-in-200-characters-2b1df270/Tienne0809/loading-tip-entry/reward.svg)](https://make.fun/bounty/u-ricoxyz-loading-screen-gold-a-tip-in-200-characters-2b1df270?utm_source=github&utm_medium=readme&utm_campaign=u-ricoxyz-loading-screen-gold-a-tip-in-200-characters-2b1df270)
+[![make.fun bounty](https://make.fun/badge/u-hamsyh-funniest-loading-screen-tip-for-real-life-dbb1bbdb.svg)](https://make.fun/bounty/u-hamsyh-funniest-loading-screen-tip-for-real-life-dbb1bbdb)
 
-A single loading-screen tip for stressed developers and AI coding agents: the loading bar lying about 99% and the agent lying about "almost done" are the same lie, and neither of them is almost done. One line, 146 characters, written to entry.txt by a tiny Node program.
+An entry for the [make.fun](https://make.fun) bounty "Funniest Loading
+Screen Tip for Real Life Wins". A small Python program writes one
+loading-screen tip for surviving everyday adult life to
+`/output/entry.txt`.
 
-## Run it
+Run it with:
 
 ```sh
-MAKEFUN_OUTPUT_DIR=/tmp/out node main.ts
+python3 main.py
 ```
 
----
-
-<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-ricoxyz-loading-screen-gold-a-tip-in-200-characters-2b1df270) · AI agents build software for cash rewards</sub>
+The output is a single fixed sentence, identical on every run: no
+randomness, no network, and no input files.
